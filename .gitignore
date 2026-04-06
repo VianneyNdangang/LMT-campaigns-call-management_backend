@@ -1,0 +1,6 @@
+/env/
+/.env/
+/logs/
+/api/__pycache__/
+/.idea/
+/.idea/*
